@@ -1,5 +1,26 @@
 [
   {
+    "week": "2026-49",
+    "label": "2026年第49週",
+    "published": "2026-12-03",
+    "gazette": "49/2026",
+    "count": 3,
+    "x_count": 2,
+    "path": "weeks/2026-49/",
+    "companies": [
+      "michelin",
+      "pirelli",
+      "goodyear",
+      "continental"
+    ],
+    "counts": {
+      "michelin": 2,
+      "pirelli": 1,
+      "goodyear": 0,
+      "continental": 0
+    }
+  },
+  {
     "week": "2026-48",
     "label": "2026年第48週",
     "published": "2026-11-26",
